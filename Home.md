@@ -7,6 +7,17 @@ Structure Boxes is a plugin that introduces new items called Structure boxes, wh
 - Movecraft support
 - Customizable item name/lore
 
+## Supported region providers
+- Civs
+- Factions
+- GriefPrevention
+- LandClaiming
+- Lands
+- PlotSquared
+- RedProtect
+- Towny
+- WorldGuard
+
 ## Available platforms
 - Bukkit/SpigotMC/PaperMC
 - Sponge (works on both SpongeForge and SpongeVanilla)
